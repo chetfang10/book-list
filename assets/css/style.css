@@ -1,0 +1,88 @@
+/*
+ * Styles for Book List Plugin
+ */
+
+.wpb-book-list-wrapper {
+  font-family: 'Vazirmatn', sans-serif;
+  font-size: 16px;
+}
+
+.wpb-add-book-form {
+  margin-bottom: 30px;
+  border: 1px solid #ccc;
+  padding: 20px;
+  border-radius: 5px;
+  background-color: #f9f9f9;
+}
+
+.wpb-add-book-form h3 {
+  margin-top: 0;
+}
+
+.wpb-add-book-form input[type='text'],
+.wpb-add-book-form input[type='number'] {
+  width: 100%;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+.wpb-add-book-form input[type='submit'] {
+  background-color: #2ea44f;
+  color: white;
+  border: 1px solid #2ea44f;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font: inherit;
+}
+
+.wpb-add-book-form input[type='submit']:hover {
+  background-color: #2c974b;
+}
+
+.wpb-book-list-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: right;
+  margin-top: 20px;
+}
+
+.wpb-book-list-table th,
+.wpb-book-list-table td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  white-space: nowrap;
+}
+
+.wpb-book-list-table th {
+  background-color: #f2f2f2;
+  font-weight: bold;
+}
+
+.wpb-book-list-table .title {
+  width: 100%;
+  white-space: wrap;
+}
+
+.wpb-book-list-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.wpb-notice {
+  padding: 15px;
+  margin-bottom: 20px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+}
+
+.wpb-notice-success {
+  color: #155724;
+  background-color: #d4edda;
+  border-color: #c3e6cb;
+}
+
+.wpb-notice-error {
+  color: #721c24;
+  background-color: #f8d7da;
+  border-color: #f5c6cb;
+}
